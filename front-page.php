@@ -28,13 +28,19 @@
   <!-- /お知らせ（news） -->
 
 
-  <!-- 私たちの想い（concept） -->
-  <?php get_template_part('template-parts/front-page/section-concept'); ?>
-  <!-- /私たちの想い（concept） -->
 
   <!-- 大切な家族との、最後の時間を穏やかに過ごしていただくために（service） -->
   <?php get_template_part('template-parts/front-page/section-service'); ?>
   <!-- /大切な家族との、最後の時間を穏やかに過ごしていただくために（service） -->
+
+  <!-- 私たちの想い（concept） -->
+  <?php get_template_part('template-parts/front-page/section-concept'); ?>
+  <!-- /私たちの想い（concept） -->
+
+
+  <!-- メモリアルグッズへの導線（goods） -->
+  <?php get_template_part('template-parts/front-page/section-goods'); ?>
+  <!-- /メモリアルグッズへの導線（goods） -->
 
   <!-- ご利用の流れ（introduce） -->
   <?php get_template_part('template-parts/front-page/section-introduce'); ?>

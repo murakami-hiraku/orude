@@ -2,12 +2,12 @@
 <?php get_header(); ?>
 <!-- /ヘッダー -->
 
-<main class="page-tempel daizenji">
+<main class="page-tempel">
   <?php
   get_template_part('template-parts/block/block-page-ttl');
   ?>
 
-  <section class="tempel section fadein">
+  <section class="tempel daizenji section fadein">
 
     <h2 class="tempel__ttl--main">大善寺</h2>
     <p class="tempel__add">〒543-0017 大阪市天王寺区城南寺町8-26</p>
@@ -166,7 +166,6 @@
 
             </div>
             <p class="notes">宗旨・宗派問わずお納めいただけます。</p>
-
             <p class="notes">他社様で火葬されたご遺骨でもご納骨可能です。</p>
           </div>
 

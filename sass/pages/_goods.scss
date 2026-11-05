@@ -26,13 +26,14 @@
     }
 
     &__txt {
+      position: static; // SPで上段の行をヒーロー上部に絶対配置するため
       width: 100%;
       font-size: 20px;
       font-weight: 400;
       line-height: 1.5;
-      padding-bottom: 36px;
 
       @include b.mq(pc) {
+        position: relative;
         width: auto;
         font-size: 32px;
         font-weight: 900;
@@ -49,19 +50,20 @@
       }
     }
 
-    // メインコピーの上の小見出し（黒文字・縁取りなし）
+    // メインコピーの上の行（メインコピーと同じ色・サイズ・縁取り）
+    // SP: 写真の人物の顔に重ならないよう、ヒーロー上部に配置。メインコピーは中央のまま
     &__lead {
       display: block;
-      margin-bottom: 0.8em;
-      color: b.$text-color-dark;
-      text-shadow: none;
-      font-size: 16px;
-      font-weight: 700;
-      line-height: 1.5;
-      padding-bottom: 100px;
+      position: absolute;
+      top: 40px;
+      left: 0;
+      right: 0;
+      text-align: center;
 
       @include b.mq(pc) {
-        font-size: 24px;
+        position: static;
+        margin-bottom: 0.6em;
+        text-align: inherit;
       }
     }
   }

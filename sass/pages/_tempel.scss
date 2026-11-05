@@ -255,6 +255,11 @@
           letter-spacing: -0.02em;
           margin-top: 24px;
           text-align: center;
+
+          // 注記が続く場合は間隔を詰める
+          & + .notes {
+            margin-top: 8px;
+          }
         }
 
         .example {
@@ -305,10 +310,6 @@
           line-height: 1.8;
         }
 
-        // 納骨代行の本文の直後に注記が来る場合の余白
-        .txt + .notes {
-          margin-top: 24px;
-        }
 
         .price {
           max-width: 300px;
@@ -490,6 +491,7 @@
       }
     }
 
+
     &__link {
       display: flex;
       justify-content: end;
@@ -530,6 +532,9 @@
     }
   }
   .raikouji {
+  }
+
+  .daizenji {
   }
 
   // 銀山寺
@@ -586,12 +591,5 @@
         }
       }
     }
-  }
-}
-
-.daizenji {
-  .block-page-ttl {
-    background-position: center center;
-    background-size: cover;
   }
 }

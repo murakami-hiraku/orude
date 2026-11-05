@@ -1134,6 +1134,7 @@
             }
 
             @include b.mq(pc) {
+              max-width: 1170px; // 3枚（來迎寺・大善寺・銀山寺）が横に並ぶ幅
               gap: clamp(40px, 4.167vw, 60px);
             }
 

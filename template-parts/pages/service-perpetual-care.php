@@ -352,6 +352,30 @@
             </div>
 
           </div>
+
+          <div class="page-s-perpetual-care__card card-3">
+            <h2 class="page-s-perpetual-care__card--ttl">銀山寺</h2>
+            <p class="page-s-perpetual-care__cards--txt">〒543-0073 大阪市天王寺区生玉寺町6-26</p>
+
+            <div class="page-s-perpetual-care__card-img">
+              <img src="<?php echo get_template_directory_uri(); ?>/img/page-perpetual/perpetual-sec8-10.jpg" alt="銀山寺 外観">
+              <img src="<?php echo get_template_directory_uri(); ?>/img/page-perpetual/perpetual-sec8-9.jpg" alt="銀山寺ペット永代納骨墓での読経">
+            </div>
+
+            <div class="page-s-perpetual-care__card--price">
+              <img src="<?php echo get_template_directory_uri(); ?>/img/common/cat-dog-icon.png" alt="">
+
+              <div class="box">
+                <p class="main">納骨料1体
+                  <span class="num">20,000</span>
+                  <span class="unit">
+                    <small class="tax">(税込)</small>
+                    <small class="yen">円</small></span>
+                </p>
+                <p class="sub">月に2回お塔婆をたてご住職が読経</p>
+              </div>
+            </div>
+          </div>
         </div>
         <!-- 追加コンテンツーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーフ -->
 
@@ -385,6 +409,12 @@
             <h2 class="page-s-perpetual-care__card-ttl">堺市南区</h2>
             <div class="page-s-perpetual-care__card-img">
               <img src="<?php echo get_template_directory_uri(); ?>/img/page-perpetual/perpetual-sec8-4.webp" alt="">
+            </div>
+          </div>
+          <div class="page-s-perpetual-care__card card-5">
+            <h2 class="page-s-perpetual-care__card-ttl">岸和田市</h2>
+            <div class="page-s-perpetual-care__card-img">
+              <img src="<?php echo get_template_directory_uri(); ?>/img/page-perpetual/perpetual-sec8-11.jpg" alt="岸和田市の永代合同墓">
             </div>
           </div>
 

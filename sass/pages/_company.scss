@@ -23,6 +23,15 @@
       background-position: 20% 50%;
     }
   }
+  // 「私たちの想い」（トップページと共通パーツ）をページ上部に配置
+  .section-concept--company {
+    margin-top: 50px;
+
+    @include b.mq(pc) {
+      margin-top: 100px;
+    }
+  }
+
   &__section {
   }
 

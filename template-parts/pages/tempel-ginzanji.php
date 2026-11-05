@@ -152,6 +152,7 @@
               </div>
             </div>
             <p class="notes notes--service">月に2回（第2土曜日と第4日曜日）お塔婆をたて、<br class="hidden-sp">ご住職に読経していただきます。<br>ご希望の方は、お立ち合いしていただけます。</p>
+            <p class="notes">宗旨・宗派問わずお納めいただけます。</p>
             <p class="notes">他社様で火葬されたご遺骨でもご納骨可能です。</p>
           </div>
 

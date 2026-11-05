@@ -162,6 +162,11 @@
       margin-top: 160px;
     }
 
+    // 「私たちの想い」なしで寺院リンクだけを出す場合
+    .section-concept--links-only & {
+      margin-top: 0;
+    }
+
     .section-concept__ttl {
       text-align: center;
     }

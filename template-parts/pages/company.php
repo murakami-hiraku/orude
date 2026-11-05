@@ -7,6 +7,13 @@
   get_template_part('template-parts/block/block-page-ttl');
   ?>
 
+  <!-- 私たちの想い（トップページと共通） -->
+  <section class="section-concept section-concept--company section fadein">
+    <?php get_template_part('template-parts/parts/parts-bg-circle'); ?>
+    <?php get_template_part('template-parts/section/section-thought'); ?>
+  </section>
+  <!-- /私たちの想い -->
+
   <section class="page-company__section section fadein">
     <div class="page-company__inner inner">
       <div class="page-company__container">

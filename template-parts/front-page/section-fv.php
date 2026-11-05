@@ -11,7 +11,7 @@
     <div class="section-fv__inner inner">
 
       <div class="section-fv__ttl">
-        <h3>ーペットの総合供養ー</h3>
+        <h3>ーペットのお葬儀・訪問火葬ー</h3>
         <h2>「家族でいてくれてありがとう」</h2>
       </div>
 

@@ -1,0 +1,103 @@
+@use "sass:map";
+@use "../../foundation/base" as b;
+
+// トップページ：メモリアルグッズへの導線（左テキスト・右写真）
+.section-goods {
+  position: relative;
+  margin-top: 100px;
+
+  @include b.mq(pc) {
+    margin-top: 200px;
+  }
+
+  &__content {
+    max-width: 600px;
+    margin-inline: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+
+    @include b.mq(pc) {
+      max-width: 1080px;
+      flex-direction: row;
+      align-items: center;
+      gap: 60px;
+    }
+  }
+
+  &__body {
+    text-align: center;
+
+    @include b.mq(pc) {
+      flex: 1;
+      text-align: left;
+    }
+  }
+
+  &__label {
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 0.1em;
+    color: b.$main-color;
+
+    @include b.mq(pc) {
+      font-size: 16px;
+    }
+  }
+
+  &__ttl {
+    margin-top: 8px;
+    font-weight: 900;
+    font-size: 20px;
+    line-height: 1.5;
+    color: b.$main-color;
+
+    @include b.mq(pc) {
+      margin-top: 12px;
+      font-size: 36px;
+      line-height: 1.4;
+    }
+  }
+
+  &__txt {
+    margin-top: 20px;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 2;
+
+    @include b.mq(pc) {
+      margin-top: 24px;
+      font-size: 16px;
+    }
+  }
+
+  &__img {
+    width: 100%;
+    overflow: hidden;
+
+    @include b.mq(pc) {
+      width: 50%;
+      max-width: 520px;
+      flex-shrink: 0;
+    }
+
+    img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      object-position: center 40%;
+      display: block;
+      box-shadow: 0px 4px 4px 0px #00000040;
+    }
+  }
+
+  .parts-btn {
+    margin-top: 25px;
+    margin-inline: auto;
+
+    @include b.mq(pc) {
+      margin-top: 30px;
+      margin-inline: 0;
+    }
+  }
+}

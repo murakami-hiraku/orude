@@ -26,10 +26,8 @@ $news_query = new WP_Query($args);
                 <span class="section-news__date"><?php echo get_the_date('Y.m.d'); ?></span>
                 <p class="section-news__txt">
                   <?php
-                  // 本文をプレーンテキストで取得
-                  $content = wp_strip_all_tags(get_the_content());
-                  // 38文字で切り捨てて、後ろに「...」を付与
-                  echo wp_html_excerpt($content, 38, '...');
+                  // 記事のタイトルを表示（長い場合は38文字で切って「...」を付与）
+                  echo esc_html(wp_html_excerpt(get_the_title(), 38, '...'));
                   ?>
                 </p>
               </div>

@@ -843,6 +843,9 @@ main {
     margin-top: 160px;
   }
 }
+.section-concept--links-only .section-concept__links {
+  margin-top: 0;
+}
 .section-concept__links .section-concept__ttl {
   text-align: center;
 }
@@ -1214,6 +1217,122 @@ main {
     margin-top: 10px;
     margin-inline: 0;
     margin-left: auto;
+  }
+}
+
+.section-goods {
+  position: relative;
+  margin-top: 100px;
+}
+@media (min-width: 1024px) {
+  .section-goods {
+    margin-top: 200px;
+  }
+}
+.section-goods__content {
+  max-width: 600px;
+  margin-inline: auto;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 30px;
+}
+@media (min-width: 1024px) {
+  .section-goods__content {
+    max-width: 1080px;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: row;
+            flex-direction: row;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    gap: 60px;
+  }
+}
+.section-goods__body {
+  text-align: center;
+}
+@media (min-width: 1024px) {
+  .section-goods__body {
+    -webkit-box-flex: 1;
+        -ms-flex: 1;
+            flex: 1;
+    text-align: left;
+  }
+}
+.section-goods__label {
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 0.1em;
+  color: #907910;
+}
+@media (min-width: 1024px) {
+  .section-goods__label {
+    font-size: 16px;
+  }
+}
+.section-goods__ttl {
+  margin-top: 8px;
+  font-weight: 900;
+  font-size: 20px;
+  line-height: 1.5;
+  color: #907910;
+}
+@media (min-width: 1024px) {
+  .section-goods__ttl {
+    margin-top: 12px;
+    font-size: 36px;
+    line-height: 1.4;
+  }
+}
+.section-goods__txt {
+  margin-top: 20px;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 2;
+}
+@media (min-width: 1024px) {
+  .section-goods__txt {
+    margin-top: 24px;
+    font-size: 16px;
+  }
+}
+.section-goods__img {
+  width: 100%;
+  overflow: hidden;
+}
+@media (min-width: 1024px) {
+  .section-goods__img {
+    width: 50%;
+    max-width: 520px;
+    -ms-flex-negative: 0;
+        flex-shrink: 0;
+  }
+}
+.section-goods__img img {
+  width: 100%;
+  aspect-ratio: 4/3;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center 40%;
+     object-position: center 40%;
+  display: block;
+  -webkit-box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.2509803922);
+          box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.2509803922);
+}
+.section-goods .parts-btn {
+  margin-top: 25px;
+  margin-inline: auto;
+}
+@media (min-width: 1024px) {
+  .section-goods .parts-btn {
+    margin-top: 30px;
+    margin-inline: 0;
   }
 }
 
@@ -1872,11 +1991,18 @@ main {
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
-  -ms-flex-wrap: wrap;
-      flex-wrap: wrap;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: row;
+          flex-direction: row;
+  -ms-flex-wrap: nowrap;
+      flex-wrap: nowrap;
   -webkit-box-pack: center;
       -ms-flex-pack: center;
           justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
   position: fixed;
   bottom: 0;
   left: 0;
@@ -1923,11 +2049,23 @@ main {
   pointer-events: auto;
   max-width: 360px;
 }
-.parts-fix-button__link:first-child {
-  margin-inline: 25%;
+.parts-fix-button__link div {
+  height: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  margin-right: 5px;
 }
-.parts-fix-button__link:nth-child(n+2) {
-  margin-top: 5px;
+.parts-fix-button__link div img {
+  height: 100%;
+  -webkit-filter: brightness(0) invert(1);
+          filter: brightness(0) invert(1);
+}
+.parts-fix-button .line {
+  background: #a6ce4f;
 }
 .parts-fix-button .link-txt {
   margin: 0;
@@ -3179,14 +3317,15 @@ main {
   }
 }
 .page-goods .block-page-ttl__txt {
+  position: static;
   width: 100%;
   font-size: 20px;
   font-weight: 400;
   line-height: 1.5;
-  padding-bottom: 36px;
 }
 @media (min-width: 1024px) {
   .page-goods .block-page-ttl__txt {
+    position: relative;
     width: auto;
     font-size: 32px;
     font-weight: 900;
@@ -3204,17 +3343,17 @@ main {
 }
 .page-goods .block-page-ttl__lead {
   display: block;
-  margin-bottom: 0.8em;
-  color: #333333;
-  text-shadow: none;
-  font-size: 16px;
-  font-weight: 700;
-  line-height: 1.5;
-  padding-bottom: 100px;
+  position: absolute;
+  top: 40px;
+  left: 0;
+  right: 0;
+  text-align: center;
 }
 @media (min-width: 1024px) {
   .page-goods .block-page-ttl__lead {
-    font-size: 24px;
+    position: static;
+    margin-bottom: 0.6em;
+    text-align: inherit;
   }
 }
 .page-goods__container {
@@ -4326,6 +4465,9 @@ main {
   margin-top: 24px;
   text-align: center;
 }
+.page-tempel .tempel__card-head .notes + .notes {
+  margin-top: 8px;
+}
 .page-tempel .tempel__card-head .example {
   font-size: 20px;
   color: #907910;
@@ -4355,9 +4497,6 @@ main {
 }
 .page-tempel .tempel__card-body .notes {
   line-height: 1.8;
-}
-.page-tempel .tempel__card-body .txt + .notes {
-  margin-top: 24px;
 }
 .page-tempel .tempel__card-body .price {
   max-width: 300px;
@@ -4663,11 +4802,6 @@ main {
 .page-tempel .ginzanji .tempel__link--tomoni .tempel__link-img img {
   -o-object-fit: cover;
      object-fit: cover;
-}
-
-.daizenji .block-page-ttl {
-  background-position: center center;
-  background-size: cover;
 }
 
 .single__inner {
@@ -8090,6 +8224,7 @@ main {
 }
 @media (min-width: 1024px) {
   .page-s-perpetual-care__section--8 .page-s-perpetual-care__inner .cards--1 {
+    max-width: 1170px;
     gap: clamp(40px, 4.167vw, 60px);
   }
 }
@@ -8803,6 +8938,14 @@ main {
 @media (min-width: 1920px) {
   .page-company .block-page-ttl {
     background-position: 20% 50%;
+  }
+}
+.page-company .section-concept--company {
+  margin-top: 50px;
+}
+@media (min-width: 1024px) {
+  .page-company .section-concept--company {
+    margin-top: 100px;
   }
 }
 .page-company__inner {
