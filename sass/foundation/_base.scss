@@ -16,6 +16,7 @@ $font-family-en: "Alice", serif;
 $font-family-en-sub: "Alegreya", serif;
 
 $breakpoints: (
+  xxs: "(max-width: 359px)",
   xs: "(max-width: 389px)",
   sp: "(max-width: 767px)",
   tb: "(min-width: 768px)",
