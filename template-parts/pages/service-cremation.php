@@ -74,15 +74,6 @@
   </section>
   <!-- /セクション2 -->
 
-
-
-
-
-  <!-- コンタクト -->
-  <?php get_template_part('template-parts/section/section-contact'); ?>
-  <!-- /コンタクト -->
-
-
   <!-- セクション4 プランについて -->
   <section class="page-s-cremation__section page-s-cremation__section--4 section fadein">
 
@@ -183,6 +174,9 @@
   </section>
   <!-- /セクション4 -->
 
+  <!-- コンタクト -->
+  <?php get_template_part('template-parts/section/section-contact'); ?>
+  <!-- /コンタクト -->
 
   <!-- セクション5 -->
   <section class="page-s-cremation__section page-s-cremation__section--5 section fadein">

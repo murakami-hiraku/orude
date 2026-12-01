@@ -5756,6 +5756,14 @@ main {
   -webkit-transform: rotate(-45deg);
           transform: rotate(-45deg);
 }
+.page-s-cremation__section--4 {
+  margin-top: 100px;
+}
+@media (min-width: 1024px) {
+  .page-s-cremation__section--4 {
+    margin-top: 200px;
+  }
+}
 .page-s-cremation__section--4 .page-s-cremation__inner .parts-bg-flower--right {
   right: 0;
   top: -15px;

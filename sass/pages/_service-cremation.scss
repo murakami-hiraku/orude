@@ -308,6 +308,11 @@
 
     // セクション４  プランについてーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
     &--4 {
+      margin-top: 100px;
+      @include b.mq(pc) {
+        margin-top: 200px;
+      }
+
       .page-s-cremation {
         &__inner {
           .parts-bg-flower--right {
