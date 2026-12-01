@@ -43,17 +43,18 @@ Template Name: ブログ一覧
           ?>
 
           <div class="page-blog__contents">
-            <?php if ($blog_query->have_posts()) : ?>
+            <?php if ($blog_query->have_posts()): ?>
 
               <!-- ブログカード -->
               <div class="page-blog__cards">
-                <?php while ($blog_query->have_posts()) : $blog_query->the_post(); ?>
+                <?php while ($blog_query->have_posts()):
+                  $blog_query->the_post(); ?>
                   <article class="page-blog__card">
                     <a href="<?php the_permalink(); ?>">
                       <div class="page-blog__card-img">
-                        <?php if (has_post_thumbnail()) : ?>
+                        <?php if (has_post_thumbnail()): ?>
                           <?php the_post_thumbnail('medium'); ?>
-                        <?php else : ?>
+                        <?php else: ?>
                           <img src="<?php echo get_template_directory_uri(); ?>/img/common/no-img.png" alt="no image">
                         <?php endif; ?>
                       </div>
@@ -65,7 +66,7 @@ Template Name: ブログ一覧
                           <?php
                           $limit = 31; // 制限文字数
                           $title = get_the_title(); // タイトルを取得
-
+                      
                           if (mb_strlen($title) > $limit) {
                             // ??文字を超える場合、??文字まで切り出して「...」を足す
                             echo esc_html(mb_substr($title, 0, $limit)) . '...';
@@ -98,14 +99,18 @@ Template Name: ブログ一覧
               $max_pages = $blog_query->max_num_pages;
               $current = max(1, get_query_var('paged'));
 
-              if ($max_pages > 1) :
-              ?>
+              if ($max_pages > 1):
+                ?>
                 <div class="page-blog__pagination">
                   <!-- 前へ -->
                   <?php if ($current > 1): ?>
-                    <a href="<?php echo get_pagenum_link($current - 1); ?>" class="page-blog__pagination-nav page-blog__pagination-nav--prev"><span class="page-blog__pagination-icon page-blog__pagination-icon--prev"></span></a>
+                    <a href="<?php echo get_pagenum_link($current - 1); ?>"
+                      class="page-blog__pagination-nav page-blog__pagination-nav--prev"><span
+                        class="page-blog__pagination-icon page-blog__pagination-icon--prev"></span></a>
                   <?php else: ?>
-                    <span class="page-blog__pagination-nav page-blog__pagination-nav--prev page-blog__pagination-nav--disabled"><span class="page-blog__pagination-icon page-blog__pagination-icon--prev page-blog__pagination-icon--disabled"></span></span>
+                    <span
+                      class="page-blog__pagination-nav page-blog__pagination-nav--prev page-blog__pagination-nav--disabled"><span
+                        class="page-blog__pagination-icon page-blog__pagination-icon--prev page-blog__pagination-icon--disabled"></span></span>
                   <?php endif; ?>
 
                   <!-- ページ番号 -->
@@ -139,23 +144,32 @@ Template Name: ブログ一覧
 
                   <!-- 次へ -->
                   <?php if ($current < $max_pages): ?>
-                    <a href="<?php echo get_pagenum_link($current + 1); ?>" class="page-blog__pagination-nav page-blog__pagination-nav--next"><span class="page-blog__pagination-icon page-blog__pagination-icon--next"></span></a>
+                    <a href="<?php echo get_pagenum_link($current + 1); ?>"
+                      class="page-blog__pagination-nav page-blog__pagination-nav--next"><span
+                        class="page-blog__pagination-icon page-blog__pagination-icon--next"></span></a>
                   <?php else: ?>
-                    <span class="page-blog__pagination-nav page-blog__pagination-nav--next page-blog__pagination-nav--disabled"><span class="page-blog__pagination-icon page-blog__pagination-icon--next page-blog__pagination-icon--disabled"></span></span>
+                    <span
+                      class="page-blog__pagination-nav page-blog__pagination-nav--next page-blog__pagination-nav--disabled"><span
+                        class="page-blog__pagination-icon page-blog__pagination-icon--next page-blog__pagination-icon--disabled"></span></span>
                   <?php endif; ?>
                 </div>
               <?php endif; ?>
-          </div>
+            </div>
 
-        <?php else : ?>
-          <p>記事がありません。</p>
-        <?php endif; ?>
+          <?php else: ?>
+            <p>記事がありません。</p>
+          <?php endif; ?>
 
-        <?php wp_reset_postdata(); ?>
+          <?php wp_reset_postdata(); ?>
         </div>
       </div>
     </div>
   </section>
+
+  <!-- スマホ専用固定ボタン -->
+  <?php get_template_part('template-parts/parts/parts-fix-button'); ?>
+  <!-- /スマホ専用固定ボタン -->
+
 </main>
 
 <?php get_template_part('template-parts/section/section-contact'); ?>

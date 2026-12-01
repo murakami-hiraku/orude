@@ -295,7 +295,8 @@
     </div>
     <div class="page-s-cremation__container">
       <div class="page-s-cremation__img">
-        <img src="<?php echo get_template_directory_uri(); ?>/img/page-cremation/cremation-sec6-price-2026.png" alt="火葬料金表（体重別・税込）">
+        <img src="<?php echo get_template_directory_uri(); ?>/img/page-cremation/cremation-sec6-price-2026.png"
+          alt="火葬料金表（体重別・税込）">
       </div>
 
       <div class="page-s-cremation__cards">
@@ -337,6 +338,10 @@
   <!-- コンタクト -->
   <?php get_template_part('template-parts/section/section-contact'); ?>
   <!-- /コンタクト -->
+
+  <!-- スマホ専用固定ボタン -->
+  <?php get_template_part('template-parts/parts/parts-fix-button'); ?>
+  <!-- /スマホ専用固定ボタン -->
 
 </main>
 

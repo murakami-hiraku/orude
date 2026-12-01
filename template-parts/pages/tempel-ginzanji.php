@@ -6,7 +6,7 @@
   <?php
   // ACF（display_title / page_ttl_bg）が未入力の場合は、ここで渡した値が使われます
   get_template_part('template-parts/block/block-page-ttl', null, [
-    'bg'    => get_template_directory_uri() . '/img/page-tempel/ginzanji-bg.jpg',
+    'bg' => get_template_directory_uri() . '/img/page-tempel/ginzanji-bg.jpg',
     'title' => '銀山寺',
   ]);
   ?>
@@ -131,7 +131,8 @@
         <div class="tempel__card card-2">
           <h2 class="tempel__card-ttl">ペット永代納骨墓</h2>
           <div class="tempel__card-img"><img
-              src="<?php echo get_template_directory_uri(); ?>/img/page-tempel/ginzanji-1.jpg" alt="銀山寺ペット永代納骨墓での読経"></div>
+              src="<?php echo get_template_directory_uri(); ?>/img/page-tempel/ginzanji-1.jpg" alt="銀山寺ペット永代納骨墓での読経">
+          </div>
           <div class="tempel__card-head">
 
             <div class="box">
@@ -151,7 +152,8 @@
                 </div>
               </div>
             </div>
-            <p class="notes notes--service">月に2回（第2土曜日と第4日曜日）お塔婆をたて、<br class="hidden-sp">ご住職に読経していただきます。<br>ご希望の方は、お立ち合いしていただけます。</p>
+            <p class="notes notes--service">月に2回（第2土曜日と第4日曜日）お塔婆をたて、<br
+                class="hidden-sp">ご住職に読経していただきます。<br>ご希望の方は、お立ち合いしていただけます。</p>
             <p class="notes">宗旨・宗派問わずお納めいただけます。</p>
             <p class="notes">他社様で火葬されたご遺骨でもご納骨可能です。</p>
           </div>
@@ -184,6 +186,10 @@
   <!-- コンタクト -->
   <?php get_template_part('template-parts/section/section-contact'); ?>
   <!-- /コンタクト -->
+
+  <!-- スマホ専用固定ボタン -->
+  <?php get_template_part('template-parts/parts/parts-fix-button'); ?>
+  <!-- /スマホ専用固定ボタン -->
 
 </main>
 

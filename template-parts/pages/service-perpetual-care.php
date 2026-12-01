@@ -358,8 +358,10 @@
             <p class="page-s-perpetual-care__cards--txt">〒543-0073 大阪市天王寺区生玉寺町6-26</p>
 
             <div class="page-s-perpetual-care__card-img">
-              <img src="<?php echo get_template_directory_uri(); ?>/img/page-perpetual/perpetual-sec8-10.jpg" alt="銀山寺 外観">
-              <img src="<?php echo get_template_directory_uri(); ?>/img/page-perpetual/perpetual-sec8-9.jpg" alt="銀山寺ペット永代納骨墓での読経">
+              <img src="<?php echo get_template_directory_uri(); ?>/img/page-perpetual/perpetual-sec8-10.jpg"
+                alt="銀山寺 外観">
+              <img src="<?php echo get_template_directory_uri(); ?>/img/page-perpetual/perpetual-sec8-9.jpg"
+                alt="銀山寺ペット永代納骨墓での読経">
             </div>
 
             <div class="page-s-perpetual-care__card--price">
@@ -414,7 +416,8 @@
           <div class="page-s-perpetual-care__card card-5">
             <h2 class="page-s-perpetual-care__card-ttl">岸和田市</h2>
             <div class="page-s-perpetual-care__card-img">
-              <img src="<?php echo get_template_directory_uri(); ?>/img/page-perpetual/perpetual-sec8-11.jpg" alt="岸和田市の永代合同墓">
+              <img src="<?php echo get_template_directory_uri(); ?>/img/page-perpetual/perpetual-sec8-11.jpg"
+                alt="岸和田市の永代合同墓">
             </div>
           </div>
 
@@ -470,6 +473,9 @@
   <?php get_template_part('template-parts/section/section-contact'); ?>
   <!-- /コンタクト -->
 
+  <!-- スマホ専用固定ボタン -->
+  <?php get_template_part('template-parts/parts/parts-fix-button'); ?>
+  <!-- /スマホ専用固定ボタン -->
 
 </main>
 

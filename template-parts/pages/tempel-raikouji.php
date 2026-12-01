@@ -184,6 +184,10 @@
   <?php get_template_part('template-parts/section/section-contact'); ?>
   <!-- /コンタクト -->
 
+  <!-- スマホ専用固定ボタン -->
+  <?php get_template_part('template-parts/parts/parts-fix-button'); ?>
+  <!-- /スマホ専用固定ボタン -->
+
 </main>
 
 <!-- フッター -->
