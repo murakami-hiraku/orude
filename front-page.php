@@ -23,6 +23,10 @@
   <?php get_template_part('template-parts/front-page/section-fv'); ?>
   <!-- /ファーストビュー(fv) -->
 
+  <!-- 協会バナー（badges） -->
+  <?php get_template_part('template-parts/section/section-badges'); ?>
+  <!-- /協会バナー（badges） -->
+
   <!-- お知らせ（news） -->
   <?php get_template_part('template-parts/section/section-news'); ?>
   <!-- /お知らせ（news） -->

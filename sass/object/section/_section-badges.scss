@@ -1,0 +1,62 @@
+@use "sass:map";
+@use "../../foundation/base" as b;
+
+.section-badges {
+  padding: 40px 20px 48px;
+  background: #fff;
+
+  &__inner {
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+
+  &__list {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px 64px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__item {
+    text-align: center;
+  }
+
+  &__link {
+    display: inline-block;
+    transition: opacity 0.2s;
+
+    &:hover {
+      opacity: 0.7;
+    }
+  }
+
+  &__img {
+    display: block;
+    width: auto;
+    height: 100%;
+    max-height: 72px; // 実画像に合わせて調整
+    max-width: 100%;
+  }
+
+  &__caption {
+    margin: 10px 0 0;
+    font-family: "Noto Serif JP", serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #222;
+  }
+
+  // SP: 縦積み
+  @media (max-width: 767px) {
+    padding: 28px 16px 36px;
+
+    &__list {
+      flex-direction: column;
+      align-items: center;
+      gap: 28px;
+    }
+  }
+}
