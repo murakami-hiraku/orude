@@ -283,7 +283,7 @@
 
     <div class="page-s-cremation__inner inner">
 
-      <h2 class="page-s-cremation__ttl">料金プラン（目安）</h2>
+      <h2 class="page-s-cremation__ttl">料金プラン</h2>
       <p class="page-s-cremation__txt">お迎えの手配からお別れの式、そしてご供養まで——<br>すべての工程を、私たちが責任を持ってお手伝いさせていただきます。</p>
       <p class="page-s-cremation__txt--sub">下記は目安となる税込料金です。正式なお見積りはお問い合わせ時にご案内いたします。</p>
     </div>
