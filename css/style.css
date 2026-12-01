@@ -2595,6 +2595,63 @@ main {
   color: #333333;
 }
 
+.section-badges {
+  margin-top: 60px;
+  padding: 40px 20px 48px;
+  background: #fff;
+}
+.section-badges__inner {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+.section-badges__list {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: flex-start;
+  gap: 40px 64px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.section-badges__item {
+  text-align: center;
+}
+.section-badges__img {
+  display: block;
+  width: auto;
+  height: 100%;
+  max-height: 72px;
+  max-width: 100%;
+}
+.section-badges__caption {
+  margin: 10px 0 0;
+  font-family: "Noto Serif JP", serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #222;
+}
+@media (max-width: 767px) {
+  .section-badges {
+    padding: 28px 16px 36px;
+  }
+  .section-badges__list {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    gap: 28px;
+  }
+}
+
 .header {
   width: 100%;
   background-color: #fff;
