@@ -49,20 +49,6 @@
         ]); ?>
       </div>
 
-      <div class="section-service__card">
-        <h3 class="section-service__card-ttl section-service__card-item">納骨代行</h3>
-        <p class="section-service__card-txt section-service__card-item">
-          ご家族らしい、かたちにとらわれないお見送りをご提案いたします。<br>想いに寄り添いながらプロデュースいたします。<br>慣れ親しんだ場所でゆっくりとお別れの時間を過ごせます。</p>
-        <div class="section-service__img section-service__card-item"><img
-            src="<?php echo get_template_directory_uri(); ?>/img/front-page/service-img-4.png" alt=""></div>
-        <?php get_template_part('template-parts/parts/parts-btn', null, [
-          'text' => '納骨代行の詳細へ',
-          'link' => '/service-perpetual-care/#content-2-sec9',
-          'class' => '' // 色を変えたい時などの識別用クラス
-        ]); ?>
-      </div>
-
-
     </div>
 
   </div>
