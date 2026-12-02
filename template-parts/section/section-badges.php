@@ -15,9 +15,8 @@
       </li>
 
       <li class="section-badges__item">
-        <img class="section-badges__img"
-          src="<?php echo get_template_directory_uri(); ?>/img/common/c-badges-yuigon.png" alt="ゆいごん白書">
-        <p class="section-badges__caption">ペットの遺言白書の取扱店</p>
+        <img class="section-badges__img-2"
+          src="<?php echo get_template_directory_uri(); ?>/img/common/c-badges-yuigon.webp" alt="ゆいごん白書">
       </li>
 
     </ul>
