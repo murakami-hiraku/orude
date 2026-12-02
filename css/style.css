@@ -2628,6 +2628,10 @@ main {
   height: 100%;
   max-height: 72px;
   max-width: 100%;
+  margin: 0 auto;
+}
+.section-badges__img-2 {
+  max-height: 120px;
 }
 .section-badges__caption {
   margin: 10px 0 0;

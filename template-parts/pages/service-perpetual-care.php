@@ -23,12 +23,13 @@
 
         <!-- コンテンツ切り替えボタン ーーーーーーーーーーーーーーーーーーーーーーーーーーーーー -->
         <div class="page-s-perpetual-care__menu">
-          <button class="page-s-perpetual-care__btn btn-1 is-active" data-target="content-1">
-            ペットと一緒のご納骨をお考えの方<span></span>
-          </button>
-          <button class="page-s-perpetual-care__btn btn-2" data-target="content-2">
+          <button class="page-s-perpetual-care__btn btn-2 is-active" data-target="content-2">
             ペットのご納骨のみをお考えの方<span></span>
           </button>
+          <button class="page-s-perpetual-care__btn btn-1" data-target="content-1">
+            ペットと一緒のご納骨をお考えの方<span></span>
+          </button>
+
         </div>
         <!-- コンテンツ切り替えボタン ーーーーーーーーーーーーーーーーーーーーーーーーーーーーー -->
 
@@ -40,7 +41,7 @@
 
 
   <!-- コンテンツ1 -->
-  <div id="content-1" class="page-s-perpetual-care__content is-active">
+  <div id="content-1" class="page-s-perpetual-care__content">
     <!-- セクション２ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー -->
 
     <section class="page-s-perpetual-care__section page-s-perpetual-care__section--2 section fadein ">
@@ -253,7 +254,7 @@
 
 
   <!-- コンテンツ2 -->
-  <div id="content-2" class="page-s-perpetual-care__content">
+  <div id="content-2" class="page-s-perpetual-care__content is-active">
 
     <!-- セクション7ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー -->
 
